@@ -8,5 +8,10 @@ author_profile: true
 {% include base_path %}
 
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  <div class="list__item">
+    <article class="archive__item">
+      <h2 class="archive__item-title">{{ post.title | escape }}</h2>
+      <p>{{ post.type | escape }}, <i>{{ post.venue | escape }}</i></p>
+    </article>
+  </div>
 {% endfor %}
